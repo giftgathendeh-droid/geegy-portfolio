@@ -105,3 +105,66 @@ footer{padding:25px 6.2%;display:flex;justify-content:space-between;align-items:
 .design-card h4{font-size:24px;letter-spacing:-1px;margin:8px 0 4px}
 .design-card p{font-size:11px;color:#77766f}
 @media(max-width:760px){.design-heading{display:block}.design-heading .section-note{margin-top:12px}.design-grid{grid-template-columns:1fr}.case-panel{height:290px}}
+
+
+/* PORTFOLIO POLISH — stronger hierarchy, project framing and poster presentation */
+:focus-visible{outline:2px solid #829d2e;outline-offset:4px}
+::selection{background:var(--acid);color:var(--ink)}
+.site-header nav a{position:relative}
+.site-header nav a:after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:var(--ink);transition:right .22s ease}
+.site-header nav a:hover:after{right:0}
+.header-cta{transition:background .2s,color .2s}
+.header-cta:hover{background:var(--ink);color:var(--paper)}
+.hero{padding-bottom:8px}
+.hero-content{padding-top:58px;padding-bottom:54px}
+.hero-description{max-width:410px}
+.section-heading{padding-bottom:22px;border-bottom:1px solid var(--line)}
+.work .section-heading{margin-bottom:38px}
+.project-grid{align-items:start;row-gap:54px}
+.project,.design-card{min-width:0}
+.case-panel,.project-media{box-shadow:0 16px 38px rgba(23,23,21,.07)}
+.case-solo{isolation:isolate}
+.case-solo:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 25%,transparent 0 18%,#17171513 18.2% 18.5%,transparent 18.7%),repeating-linear-gradient(135deg,transparent 0 24px,#1717150a 25px 26px);z-index:-1}
+.case-solo:after{content:"SOCIAL / STRATEGY / COMMUNITY";position:absolute;left:24px;bottom:55px;font:9px 'DM Mono',monospace;letter-spacing:.15em;opacity:.65}
+.case-way{isolation:isolate}
+.case-way:before{content:"";position:absolute;width:72%;aspect-ratio:1;border:1px solid #f2f0eb35;border-radius:50%;box-shadow:0 0 0 35px #f2f0eb08,0 0 0 75px #f2f0eb08;z-index:-1}
+.project-caption{border-top:1px solid var(--line);margin-top:17px;padding-top:18px}
+.project-caption h3{font-size:28px}
+.project-caption>p{font-size:12px;max-width:360px}
+.project-category{letter-spacing:.12em}
+.design-heading{margin-top:105px}
+.design-heading h3{font-size:clamp(38px,4.5vw,58px)}
+.design-grid{gap:26px;align-items:start}
+.design-card{background:#e7e5de;border:1px solid #d8d5cc;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+.design-card:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(23,23,21,.12)}
+.design-card img{aspect-ratio:4/5;object-fit:contain;padding:12px;background:#dedcd5;transition:transform .35s ease}
+.design-card:hover img{transform:scale(1.015)}
+.design-card>div{padding:20px 20px 23px;background:#e7e5de}
+.design-card span{font-size:9px;letter-spacing:.14em}
+.design-card h4{font-size:27px;margin:9px 0 5px}
+.design-card p{font-size:11px;line-height:1.7}
+.services .section-heading{border-color:#c9c6bd}
+.service{transition:background .2s ease,padding .2s ease}
+.service:hover{background:#ffffff35;padding-left:14px;padding-right:14px}
+.contact-link{transition:color .2s ease}
+.contact-link:hover{color:var(--acid)}
+footer a:hover{color:var(--acid)}
+@media(min-width:1100px){
+ .section-pad{padding-left:10.5%;padding-right:10.5%}
+ .design-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+ .design-card img{max-height:760px}
+}
+@media(max-width:760px){
+ .hero-content{padding-top:38px}
+ .section-heading{padding-bottom:17px}
+ .project-grid{row-gap:42px}
+ .project-caption{margin-top:12px}
+ .design-heading{margin-top:76px}
+ .design-grid{gap:22px}
+ .design-card img{aspect-ratio:4/5;padding:9px}
+ .design-card>div{padding:17px}
+}
+@media(prefers-reduced-motion:reduce){
+ .design-card,.design-card img,.service,.site-header nav a:after{transition:none}
+ .design-card:hover,.service:hover{transform:none}
+}
