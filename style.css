@@ -40,3 +40,60 @@ main,footer{position:relative;z-index:2}.hero{isolation:isolate}.hero-image{will
 @keyframes contactFloat{to{transform:translate(-7%,12%) rotate(24deg)}}
 @media(hover:hover) and (pointer:fine){.feature-project,.poster,.capability{transition:transform .35s ease}.feature-project:hover .feature-visual{transform:translateY(-5px)}.nav-contact:hover,.discover:hover{transform:translateY(-3px)}}
 @media(prefers-reduced-motion:reduce){.motion-canvas,.cursor-glow{display:none}.motion-marquee-track,.solo-visual:after,.visual-orbit,.way-visual:before,.way-visual:after,.contact:before{animation:none}}
+
+
+
+/* GEEGY / GALICE DIRECTION — hazy, analog, intimate */
+:root{--bg:#0b090a;--ink:#e8e1dc;--muted:#9b8e8b;--line:#382d30;--cyan:#c68f8c}
+body{background:#0b090a;color:#e8e1dc}
+.nav{background:#0b090ae8;border-color:#ffffff12}
+.logo span,.eyebrow,.discover b,.project-index,.poster-caption>span,.capability>span,.capability>b,.under-link{color:#c68f8c}
+.nav nav a{color:#a99d99}
+.hero{background:#100c0e}
+.hero-image{filter:grayscale(1) sepia(.22) contrast(.82) brightness(.55);opacity:.56;transform:scale(1.08);animation:memoryDrift 38s ease-in-out infinite alternate}
+.hero-shade{background:linear-gradient(90deg,#0b090af0 0%,#0b090aa6 55%,#0b090a38 100%),linear-gradient(0deg,#0b090a 0%,transparent 42%,#0b090a70 100%)}
+.hero h1{font-weight:600;letter-spacing:-.115em;text-shadow:0 0 1px #fff8,5px 4px 0 #c68f8c20}
+.hero h1 em,.dot,.intro-band em,.section-top h2 em,.design-intro h3 em,.about h2 em{color:#c68f8c}
+.hero .eyebrow i{background:#c68f8c;box-shadow:0 0 13px #c68f8c}
+.hero-meta,.hero-side,.hero-count{color:#b3a6a2}
+.intro-band{background:#100c0e;border-color:#382d30}
+.intro-band p{font-weight:500}
+.motion-marquee{background:#100c0e;border-color:#382d30;padding:15px 0}
+.motion-marquee-track{animation-duration:52s}
+.motion-marquee span{color:#a99a97;letter-spacing:.3em}
+.motion-marquee b{color:#c68f8c}
+.section{background-color:#0b090a}
+.section-top h2{font-weight:600}
+.solo-visual{background:radial-gradient(ellipse at 70% 35%,#8d6866 0,#493638 22%,#211719 52%,#0c090b 100%)}
+.visual-grid{opacity:.28;background-image:linear-gradient(#e8c9c91a 1px,transparent 1px),linear-gradient(90deg,#e8c9c91a 1px,transparent 1px);mask-image:linear-gradient(120deg,black,transparent 80%)}
+.solo-word{font-weight:600;text-shadow:0 18px 80px #000a;filter:blur(.15px)}
+.solo-word i{color:#d4b4ad}
+.solo-visual:after{border-color:#d4b4ad55;box-shadow:0 0 0 35px #d4b4ad0a,0 0 0 90px #d4b4ad06;animation-duration:15s}
+.visual-orbit{border-color:#d4b4ad55;animation-duration:48s}
+.good-visual{background:#171012}
+.good-visual video{filter:grayscale(.48) sepia(.18) contrast(.9)}
+.way-visual{background:radial-gradient(ellipse at 50% 45%,#78615f 0,#302426 38%,#100b0d 78%)}
+.way-word span{color:#c68f8c}
+.way-visual:before,.way-visual:after{border-color:#d8b6b433}
+.way-visual:before{animation-duration:28s}.way-visual:after{animation-duration:34s}
+.visual-bottom,.way-sub{color:#d3c2bd}
+.project-info{border-color:#382d30}
+.poster-image{background:#100c0e;border-color:#ffffff13}
+.poster-image img{filter:grayscale(.12) sepia(.08)}
+.services{background:#100c0e;border-color:#382d30}
+.capabilities{border-color:#382d30}
+.capability{border-color:#382d30}
+.capability:hover{background:#c68f8c08}
+.about{background:radial-gradient(ellipse at 12% 50%,#291b1e 0,transparent 52%)}
+.about-tags span{border-color:#594346;color:#c4b2ad}
+.contact{background:linear-gradient(130deg,#bca6a1,#947875 55%,#6e555b);color:#100b0d}
+.contact-top .eyebrow{color:#382629}
+.contact-top>span:last-child,.contact-bottom{color:#49363a}
+.contact h2 em{color:#503d46}
+.contact-email{border-color:#49363a;color:#100b0d}
+.contact:before{border-color:#ffffff35;box-shadow:0 0 0 35px #ffffff10,0 0 0 80px #ffffff08;animation-duration:26s}
+.scroll-progress{background:linear-gradient(90deg,#c68f8c,#e0c9bc);box-shadow:0 0 12px #c68f8c88}
+.cursor-glow{display:none}
+.motion-canvas{opacity:.12}
+@keyframes memoryDrift{0%{transform:scale(1.08) translate3d(-1%,0,0);filter:grayscale(1) sepia(.22) contrast(.82) brightness(.52) blur(1px)}100%{transform:scale(1.17) translate3d(1.5%,-1%,0);filter:grayscale(1) sepia(.3) contrast(.9) brightness(.62) blur(2px)}}
+@media(prefers-reduced-motion:reduce){.hero-image{animation:none}}
