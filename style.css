@@ -13,3 +13,30 @@
 footer{padding:25px 6%;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff18;color:#9ca7a8}footer>span,footer>a:last-child{font-size:8px}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:none}
 @keyframes scroll{0%{transform:translateY(0);opacity:1}100%{transform:translateY(23px);opacity:0}}@keyframes heroDrift{to{transform:scale(1.12) translateY(-1.5%)}}@media(max-width:760px){.nav{height:65px;padding:0 5%}.nav nav{gap:14px}.nav nav a,.nav-contact{font-size:7px}.logo{font-size:20px}.nav-contact{padding:10px}.hero{min-height:720px;height:92svh;padding:100px 6% 40px}.hero-meta{font-size:7px;gap:15px}.hero-meta span:last-child{text-align:right}.hero h1{font-size:clamp(75px,16vw,125px);margin:34px 0}.hero-bottom{gap:30px;align-items:flex-start;flex-direction:column}.hero-bottom p{font-size:12px}.hero-side{right:2%;font-size:7px}.hero-count{right:7%;bottom:35px}.intro-band{padding:34px 6%;grid-template-columns:1fr 2fr;gap:15px}.intro-band>span:last-child{display:none}.intro-band p{font-size:24px}.section{padding:90px 6%}.section-top{display:block;margin-bottom:48px}.section-top h2{font-size:76px}.section-top>p{margin-top:22px}.feature-project{margin-bottom:75px}.feature-visual{height:430px}.project-info{grid-template-columns:1fr;gap:8px}.project-info>p{max-width:600px}.design-intro{display:block;margin-top:20px}.design-intro>p{margin-top:20px}.poster-grid{grid-template-columns:1fr;gap:35px}.poster-image img{height:440px}.capability{grid-template-columns:30px 1fr 20px;gap:12px;padding:26px 0}.about-layout{grid-template-columns:1fr;gap:40px}.about h2{font-size:75px}.contact{padding:75px 6% 25px}.contact h2{font-size:clamp(58px,12vw,90px);margin:75px 0 45px}.contact-bottom{gap:14px;flex-direction:column}footer{padding:22px 5%;gap:12px}footer>span{display:none}}@media(max-width:400px){.nav nav{gap:9px}.nav nav a{font-size:6px}.nav-contact{font-size:6px}.hero h1{font-size:70px}.hero-meta{font-size:6px}.feature-visual{height:350px}.solo-word{font-size:100px}.way-word{font-size:53px}.about h2{font-size:61px}.contact h2{font-size:55px}.poster-image img{height:380px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-image{animation:none}.reveal{opacity:1;transform:none;transition:none}.scroll-line span{animation:none}}
+
+
+/* LIVE MOTION LAYER */
+main,footer{position:relative;z-index:2}.hero{isolation:isolate}.hero-image{will-change:transform}.hero h1{animation:heroEnter 1.15s cubic-bezier(.16,1,.3,1) both}.hero .eyebrow{animation:riseIn .8s .18s both}.hero-bottom{animation:riseIn .9s .35s both}
+.motion-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:.52}
+.scroll-progress{position:fixed;top:0;left:0;width:0;height:3px;background:linear-gradient(90deg,#9be9e9,#a9a8ff);z-index:60;box-shadow:0 0 14px #9be9e9aa}
+.cursor-glow{position:fixed;left:0;top:0;width:260px;height:260px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,#9be9e91a 0,transparent 68%);transform:translate(-50%,-50%);mix-blend-mode:screen}
+.motion-marquee{overflow:hidden;border-block:1px solid #ffffff18;padding:19px 0;background:#0c1216;position:relative;z-index:2}
+.motion-marquee-track{display:flex;width:max-content;animation:marqueeRun 28s linear infinite}
+.motion-marquee span{font:10px var(--mono);letter-spacing:.22em;color:#d8e4e4;padding:0 28px;white-space:nowrap}
+.motion-marquee b{color:var(--cyan);font-weight:400}
+.solo-visual:after{content:"";position:absolute;width:55%;aspect-ratio:1;border:1px solid #b8f4f455;border-radius:50%;animation:orbitPulse 7s ease-in-out infinite;box-shadow:0 0 0 35px #b8f4f40a,0 0 0 90px #b8f4f408}
+.visual-orbit{animation:orbitSpin 22s linear infinite}
+.way-visual:before{animation:wayOrbit 16s ease-in-out infinite alternate}.way-visual:after{animation:wayOrbit 19s ease-in-out infinite alternate-reverse}
+.feature-visual,.poster-image,.capability{transform-style:preserve-3d}.feature-visual{transition:filter .5s}.feature-project:hover .feature-visual{filter:saturate(1.12)}.poster-image img{will-change:transform}
+.capability>b{transition:transform .35s}.capability:hover>b{transform:translate(5px,-5px)}
+.nav nav a,.nav-contact,.discover,.under-link,.contact-email{transition:all .3s}
+.contact{overflow:hidden}.contact:before{content:"";position:absolute;width:45vw;height:45vw;right:-10%;top:-45%;border:1px solid #ffffff55;border-radius:50%;box-shadow:0 0 0 35px #ffffff18,0 0 0 80px #ffffff10;animation:contactFloat 12s ease-in-out infinite alternate}
+@keyframes heroEnter{from{opacity:0;transform:translateY(55px);filter:blur(12px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes riseIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes marqueeRun{to{transform:translateX(-50%)}}
+@keyframes orbitPulse{0%,100%{transform:scale(.86) rotate(0);opacity:.35}50%{transform:scale(1.08) rotate(25deg);opacity:.85}}
+@keyframes orbitSpin{to{transform:rotate(360deg)}}
+@keyframes wayOrbit{to{transform:rotate(32deg) scale(1.12)}}
+@keyframes contactFloat{to{transform:translate(-7%,12%) rotate(24deg)}}
+@media(hover:hover) and (pointer:fine){.feature-project,.poster,.capability{transition:transform .35s ease}.feature-project:hover .feature-visual{transform:translateY(-5px)}.nav-contact:hover,.discover:hover{transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.motion-canvas,.cursor-glow{display:none}.motion-marquee-track,.solo-visual:after,.visual-orbit,.way-visual:before,.way-visual:after,.contact:before{animation:none}}
