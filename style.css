@@ -84,3 +84,24 @@ footer{padding:25px 6.2%;display:flex;justify-content:space-between;align-items:
 @media(max-width:420px){
  .project-media,.project-featured .project-media{height:340px}
 }
+
+
+/* GRAPHIC DESIGN + CASE STUDY UPDATE */
+.hero-bottomline{flex-wrap:wrap;gap:12px 22px}
+.case-panel{height:340px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:28px}
+.case-solo{background:linear-gradient(135deg,#d7f36a,#b6c77a 55%,#69715a);color:#171715}
+.case-mark{font-size:clamp(120px,22vw,260px);font-weight:800;letter-spacing:-.13em;line-height:1}
+.case-way{background:#191a18;color:#f2f0eb;flex-direction:column;gap:12px}
+.case-way strong{font-size:clamp(42px,8vw,100px);letter-spacing:-.1em}
+.case-index,.case-foot{position:absolute;font:9px 'DM Mono',monospace;letter-spacing:.12em}
+.case-index{top:22px;left:24px}.case-foot{bottom:22px;right:24px}
+.design-heading{display:flex;justify-content:space-between;align-items:flex-end;margin:90px 0 28px;padding-top:32px;border-top:1px solid var(--line)}
+.design-heading h3{font-size:clamp(32px,4vw,52px);letter-spacing:-.07em;margin-top:10px}
+.design-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.design-card{min-width:0;background:#e7e5de}
+.design-card img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#d2d0c9}
+.design-card>div{padding:18px 18px 20px}
+.design-card span{font:9px 'DM Mono',monospace;letter-spacing:.1em;color:#77766f}
+.design-card h4{font-size:24px;letter-spacing:-1px;margin:8px 0 4px}
+.design-card p{font-size:11px;color:#77766f}
+@media(max-width:760px){.design-heading{display:block}.design-heading .section-note{margin-top:12px}.design-grid{grid-template-columns:1fr}.case-panel{height:290px}}
